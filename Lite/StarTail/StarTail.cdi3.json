@@ -1,0 +1,307 @@
+{
+  "Version": 3,
+  "Parameters": [
+    {
+      "Id": "ParamAngleX",
+      "GroupId": "",
+      "Name": "头部左右"
+    },
+    {
+      "Id": "ParamAngleY",
+      "GroupId": "",
+      "Name": "头部上下"
+    },
+    {
+      "Id": "ParamAngleZ",
+      "GroupId": "",
+      "Name": "头部倾斜"
+    },
+    {
+      "Id": "ParamEyeLOpen",
+      "GroupId": "",
+      "Name": "左眼开合"
+    },
+    {
+      "Id": "ParamEyeROpen",
+      "GroupId": "",
+      "Name": "右眼开合"
+    },
+    {
+      "Id": "ParamEyeLSmile",
+      "GroupId": "",
+      "Name": "左眼笑意"
+    },
+    {
+      "Id": "ParamEyeRSmile",
+      "GroupId": "",
+      "Name": "右眼笑意"
+    },
+    {
+      "Id": "ParamEyeBallX",
+      "GroupId": "",
+      "Name": "共同视线横向"
+    },
+    {
+      "Id": "ParamEyeBallY",
+      "GroupId": "",
+      "Name": "共同视线纵向"
+    },
+    {
+      "Id": "ParamBrowLY",
+      "GroupId": "",
+      "Name": "左眉抬升"
+    },
+    {
+      "Id": "ParamBrowRY",
+      "GroupId": "",
+      "Name": "右眉抬升"
+    },
+    {
+      "Id": "ParamMouthOpenY",
+      "GroupId": "",
+      "Name": "开口量"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "GroupId": "",
+      "Name": "嘴角曲率"
+    },
+    {
+      "Id": "ParamBodyAngleX",
+      "GroupId": "",
+      "Name": "身体左右"
+    },
+    {
+      "Id": "ParamBodyAngleY",
+      "GroupId": "",
+      "Name": "身体上下"
+    },
+    {
+      "Id": "ParamBodyAngleZ",
+      "GroupId": "",
+      "Name": "身体倾斜"
+    },
+    {
+      "Id": "ParamBreath",
+      "GroupId": "",
+      "Name": "呼吸"
+    },
+    {
+      "Id": "ParamEarL",
+      "GroupId": "",
+      "Name": "左耳弹动"
+    },
+    {
+      "Id": "ParamEarR",
+      "GroupId": "",
+      "Name": "右耳弹动"
+    },
+    {
+      "Id": "ParamHairFront",
+      "GroupId": "",
+      "Name": "额发摆动"
+    },
+    {
+      "Id": "ParamHairSide",
+      "GroupId": "",
+      "Name": "颊毛摆动"
+    },
+    {
+      "Id": "ParamChestFur",
+      "GroupId": "",
+      "Name": "胸毛摆动"
+    },
+    {
+      "Id": "ParamTailBase",
+      "GroupId": "",
+      "Name": "卷尾根部"
+    },
+    {
+      "Id": "ParamTailTip",
+      "GroupId": "",
+      "Name": "卷尾末端"
+    },
+    {
+      "Id": "ParamPawL",
+      "GroupId": "",
+      "Name": "左前爪抬落"
+    },
+    {
+      "Id": "ParamPawR",
+      "GroupId": "",
+      "Name": "右前爪抬落"
+    },
+    {
+      "Id": "ParamFootL",
+      "GroupId": "",
+      "Name": "左后脚"
+    },
+    {
+      "Id": "ParamFootR",
+      "GroupId": "",
+      "Name": "右后脚"
+    },
+    {
+      "Id": "ParamSpreadL",
+      "GroupId": "",
+      "Name": "左前爪展指"
+    },
+    {
+      "Id": "ParamSpreadR",
+      "GroupId": "",
+      "Name": "右前爪展指"
+    },
+    {
+      "Id": "ParamBrowLAngle",
+      "GroupId": "",
+      "Name": "左眉角度"
+    },
+    {
+      "Id": "ParamBrowRAngle",
+      "GroupId": "",
+      "Name": "右眉角度"
+    },
+    {
+      "Id": "ParamCheek",
+      "GroupId": "",
+      "Name": "脸红"
+    },
+    {
+      "Id": "ParamEyeBallForm",
+      "GroupId": "",
+      "Name": "瞳孔缩放"
+    },
+    {
+      "Id": "ParamEyeSpark",
+      "GroupId": "",
+      "Name": "眼神光"
+    },
+    {
+      "Id": "ParamMouthRound",
+      "GroupId": "",
+      "Name": "圆唇"
+    },
+    {
+      "Id": "ParamTailSwing",
+      "GroupId": "",
+      "Name": "主动摆尾"
+    },
+    {
+      "Id": "ParamEarPose",
+      "GroupId": "",
+      "Name": "立耳与垂耳"
+    },
+    {
+      "Id": "ParamSway",
+      "GroupId": "",
+      "Name": "待机重心"
+    },
+    {
+      "Id": "ParamPuff",
+      "GroupId": "",
+      "Name": "鼓腮"
+    },
+    {
+      "Id": "ParamTongue",
+      "GroupId": "",
+      "Name": "舌尖抬落"
+    },
+    {
+      "Id": "ParamFangs",
+      "GroupId": "",
+      "Name": "尖牙显示"
+    },
+    {
+      "Id": "ParamPawBounceL",
+      "GroupId": "",
+      "Name": "左掌回弹"
+    },
+    {
+      "Id": "ParamPawBounceR",
+      "GroupId": "",
+      "Name": "右掌回弹"
+    },
+    {
+      "Id": "ParamEyeJiggle",
+      "GroupId": "",
+      "Name": "眼神光惯性"
+    },
+    {
+      "Id": "ParamEarFlickL",
+      "GroupId": "",
+      "Name": "左耳主动抖动"
+    },
+    {
+      "Id": "ParamEarFlickR",
+      "GroupId": "",
+      "Name": "右耳主动抖动"
+    }
+  ],
+  "ParameterGroups": [],
+  "Parts": [
+    {
+      "Id": "Part_TailBack",
+      "Name": "TailBack"
+    },
+    {
+      "Id": "Part_Legs",
+      "Name": "Legs"
+    },
+    {
+      "Id": "Part_Hind_R",
+      "Name": "Hind_R"
+    },
+    {
+      "Id": "Part_Hind_L",
+      "Name": "Hind_L"
+    },
+    {
+      "Id": "Part_Arms",
+      "Name": "Arms"
+    },
+    {
+      "Id": "Part_Body",
+      "Name": "Body"
+    },
+    {
+      "Id": "Part_TailFront",
+      "Name": "TailFront"
+    },
+    {
+      "Id": "Part_Neck",
+      "Name": "Neck"
+    },
+    {
+      "Id": "Part_Ears",
+      "Name": "Ears"
+    },
+    {
+      "Id": "Part_Head",
+      "Name": "Head"
+    },
+    {
+      "Id": "Part_Eye_R",
+      "Name": "Eye_R"
+    },
+    {
+      "Id": "Part_Eye_L",
+      "Name": "Eye_L"
+    },
+    {
+      "Id": "Part_Mouth",
+      "Name": "Mouth"
+    },
+    {
+      "Id": "Part_Forelock",
+      "Name": "Forelock"
+    },
+    {
+      "Id": "Part_Paw_R",
+      "Name": "Paw_R"
+    },
+    {
+      "Id": "Part_Paw_L",
+      "Name": "Paw_L"
+    }
+  ]
+}

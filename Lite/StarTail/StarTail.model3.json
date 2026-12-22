@@ -1,0 +1,116 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "StarTail.moc3",
+    "Textures": [
+      "StarTail.2048/texture_00.png"
+    ],
+    "DisplayInfo": "StarTail.cdi3.json",
+    "Physics": "StarTail.physics3.json",
+    "Expressions": [
+      {
+        "Name": "01_Smile",
+        "File": "Expressions/01_Smile.exp3.json"
+      },
+      {
+        "Name": "02_Happy",
+        "File": "Expressions/02_Happy.exp3.json"
+      },
+      {
+        "Name": "03_Fangs",
+        "File": "Expressions/03_Fangs.exp3.json"
+      },
+      {
+        "Name": "04_Wink",
+        "File": "Expressions/04_Wink.exp3.json"
+      },
+      {
+        "Name": "05_Surprise",
+        "File": "Expressions/05_Surprise.exp3.json"
+      },
+      {
+        "Name": "06_Droop",
+        "File": "Expressions/06_Droop.exp3.json"
+      },
+      {
+        "Name": "07_Puff",
+        "File": "Expressions/07_Puff.exp3.json"
+      },
+      {
+        "Name": "08_Stars",
+        "File": "Expressions/08_Stars.exp3.json"
+      },
+      {
+        "Name": "09_Sleep",
+        "File": "Expressions/09_Sleep.exp3.json"
+      },
+      {
+        "Name": "10_Curious",
+        "File": "Expressions/10_Curious.exp3.json"
+      }
+    ],
+    "Motions": {
+      "Idle": [
+        {
+          "File": "Motions/01_Breathe.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        }
+      ],
+      "TapBody": [
+        {
+          "File": "Motions/02_Wave.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/03_Listen.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/04_Stretch.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/05_Pat.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/06_Swish.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ],
+  "HitAreas": [
+    {
+      "Id": "ArtMesh_Coat",
+      "Name": "Body"
+    },
+    {
+      "Id": "ArtMesh_Face_Base",
+      "Name": "Head"
+    }
+  ]
+}

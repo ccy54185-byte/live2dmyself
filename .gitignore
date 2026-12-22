@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.vtube.json
+*.psd
+*.cmo3
+__pycache__/
+node_modules/
+.venv/

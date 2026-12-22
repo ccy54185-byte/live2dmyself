@@ -1,0 +1,7 @@
+*.csv text eol=crlf
+*.md text eol=lf
+*.json text eol=lf
+*.moc3 binary
+*.png binary
+*.zip binary
+*.mp4 binary
