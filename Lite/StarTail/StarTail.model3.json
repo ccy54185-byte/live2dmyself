@@ -3,7 +3,8 @@
   "FileReferences": {
     "Moc": "StarTail.moc3",
     "Textures": [
-      "StarTail.2048/texture_00.png"
+      "StarTail.2048/texture_00.png",
+      "Raised.1024/texture_00.png"
     ],
     "DisplayInfo": "StarTail.cdi3.json",
     "Physics": "StarTail.physics3.json",

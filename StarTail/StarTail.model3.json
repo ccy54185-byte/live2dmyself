@@ -4,7 +4,8 @@
     "Moc": "StarTail.moc3",
     "Textures": [
       "StarTail.4096/texture_00.png",
-      "StarTail.4096/texture_01.png"
+      "StarTail.4096/texture_01.png",
+      "Raised.1024/texture_00.png"
     ],
     "DisplayInfo": "StarTail.cdi3.json",
     "Physics": "StarTail.physics3.json",
