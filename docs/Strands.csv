@@ -1,4 +1,4 @@
-﻿发束,部位,网格,HD 局部物理参数,共用物理参数,发根坐标,发尖坐标
+﻿发束,分层位置,网格,HD 专属参数,共用物理输入,根部 XY,梢部 XY
 LockWingR,外层与鬓发,ArtMesh_LockWingR,ParamHairLockWingR,ParamHairR,373 / 123,295 / 137
 LockWingL,外层与鬓发,ArtMesh_LockWingL,ParamHairLockWingL,ParamHairL,470 / 122,575 / 136
 LockOuterR,外层与鬓发,ArtMesh_LockOuterR,ParamHairLockOuterR,ParamHairR,352 / 152,274 / 186
