@@ -242,6 +242,11 @@
       "Name": "待机微风"
     },
     {
+      "Id": "ParamHairPitchTip",
+      "GroupId": "",
+      "Name": "发尖上下惯性"
+    },
+    {
       "Id": "ParamHairTuft",
       "GroupId": "",
       "Name": "蓝额毛惯性"
@@ -429,6 +434,10 @@
     {
       "Id": "Part_Ears",
       "Name": "Ears"
+    },
+    {
+      "Id": "Part_HairUnder",
+      "Name": "HairUnder"
     },
     {
       "Id": "Part_Head",

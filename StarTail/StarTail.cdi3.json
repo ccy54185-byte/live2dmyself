@@ -242,6 +242,11 @@
       "Name": "待机微风"
     },
     {
+      "Id": "ParamHairPitchTip",
+      "GroupId": "",
+      "Name": "发尖上下惯性"
+    },
+    {
       "Id": "ParamHairTuft",
       "GroupId": "",
       "Name": "蓝额毛惯性"
@@ -360,6 +365,101 @@
       "Id": "ParamHairCrestSprout",
       "GroupId": "",
       "Name": "独立发束 CrestSprout"
+    },
+    {
+      "Id": "ParamHairBang_L",
+      "GroupId": "",
+      "Name": "独立发束 Bang_L"
+    },
+    {
+      "Id": "ParamHairBang_R",
+      "GroupId": "",
+      "Name": "独立发束 Bang_R"
+    },
+    {
+      "Id": "ParamHairSwoop",
+      "GroupId": "",
+      "Name": "独立发束 Swoop"
+    },
+    {
+      "Id": "ParamHairLockNapeR1",
+      "GroupId": "",
+      "Name": "独立发束 LockNapeR1"
+    },
+    {
+      "Id": "ParamHairLockNapeL1",
+      "GroupId": "",
+      "Name": "独立发束 LockNapeL1"
+    },
+    {
+      "Id": "ParamHairLockNapeR2",
+      "GroupId": "",
+      "Name": "独立发束 LockNapeR2"
+    },
+    {
+      "Id": "ParamHairLockNapeL2",
+      "GroupId": "",
+      "Name": "独立发束 LockNapeL2"
+    },
+    {
+      "Id": "ParamHairLockNapeR3",
+      "GroupId": "",
+      "Name": "独立发束 LockNapeR3"
+    },
+    {
+      "Id": "ParamHairLockNapeL3",
+      "GroupId": "",
+      "Name": "独立发束 LockNapeL3"
+    },
+    {
+      "Id": "ParamHairLockTempleR1",
+      "GroupId": "",
+      "Name": "独立发束 LockTempleR1"
+    },
+    {
+      "Id": "ParamHairLockTempleL1",
+      "GroupId": "",
+      "Name": "独立发束 LockTempleL1"
+    },
+    {
+      "Id": "ParamHairLockTempleR2",
+      "GroupId": "",
+      "Name": "独立发束 LockTempleR2"
+    },
+    {
+      "Id": "ParamHairLockTempleL2",
+      "GroupId": "",
+      "Name": "独立发束 LockTempleL2"
+    },
+    {
+      "Id": "ParamHairLockBrowR1",
+      "GroupId": "",
+      "Name": "独立发束 LockBrowR1"
+    },
+    {
+      "Id": "ParamHairLockBrowL1",
+      "GroupId": "",
+      "Name": "独立发束 LockBrowL1"
+    },
+    {
+      "Id": "ParamHairLockBrowR2",
+      "GroupId": "",
+      "Name": "独立发束 LockBrowR2"
+    },
+    {
+      "Id": "ParamHairLockBrowL2",
+      "GroupId": "",
+      "Name": "独立发束 LockBrowL2"
+    },
+    {
+      "Id": "ParamHairCrestFlare",
+      "GroupId": "",
+      "Name": "独立发束 CrestFlare"
+    },
+    {
+      "Id": "ParamHairCrestCrown",
+      "GroupId": "",
+      "Name": "独立发束 CrestCrown"
     },
     {
       "Id": "ParamA",
@@ -504,6 +604,10 @@
     {
       "Id": "Part_Ears",
       "Name": "Ears"
+    },
+    {
+      "Id": "Part_HairUnder",
+      "Name": "HairUnder"
     },
     {
       "Id": "Part_Head",

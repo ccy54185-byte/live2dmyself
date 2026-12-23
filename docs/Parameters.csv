@@ -47,6 +47,7 @@ ParamEyeJiggle,眼神光惯性,-1,0,1,-1 / 0 / 1,物理,Reflected light,,,-1,1,�
 ParamEarFlickL,左耳主动抖动,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
 ParamEarFlickR,右耳主动抖动,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
 ParamWind,待机微风,-1.0,0,1.0,-1 / 0 / 1,待机,01_Breathe,,,-1.0,1.0,避免多路呼吸同时驱动,HD + Lite
+ParamHairPitchTip,发尖上下惯性,-1.0,0,1.0,-1 / 0 / 1,物理,Fringe pitch,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
 ParamHairTuft,蓝额毛惯性,-1.0,0,1.0,-1 / 0 / 1,物理,Blue crest,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
 ParamHairLift,刘海俯仰回弹,-1.0,0,1.0,-1 / 0 / 1,物理,Fringe pitch,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
 ParamHairL,左侧刘海惯性,-1.0,0,1.0,-1 / 0 / 1,物理,Temple L,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
@@ -71,6 +72,25 @@ ParamHairLockHeart,独立发束 LockHeart,-1.0,0,1.0,-1 / 0 / 1,物理,Strand Lo
 ParamHairCrestHook,独立发束 CrestHook,-1.0,0,1.0,-1 / 0 / 1,物理,Strand CrestHook,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
 ParamHairCrestLow,独立发束 CrestLow,-1.0,0,1.0,-1 / 0 / 1,物理,Strand CrestLow,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
 ParamHairCrestSprout,独立发束 CrestSprout,-1.0,0,1.0,-1 / 0 / 1,物理,Strand CrestSprout,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairBang_L,独立发束 Bang_L,-1.0,0,1.0,-1 / 0 / 1,物理,Strand Bang_L,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairBang_R,独立发束 Bang_R,-1.0,0,1.0,-1 / 0 / 1,物理,Strand Bang_R,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairSwoop,独立发束 Swoop,-1.0,0,1.0,-1 / 0 / 1,物理,Strand Swoop,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockNapeR1,独立发束 LockNapeR1,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockNapeR1,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockNapeL1,独立发束 LockNapeL1,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockNapeL1,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockNapeR2,独立发束 LockNapeR2,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockNapeR2,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockNapeL2,独立发束 LockNapeL2,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockNapeL2,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockNapeR3,独立发束 LockNapeR3,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockNapeR3,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockNapeL3,独立发束 LockNapeL3,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockNapeL3,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockTempleR1,独立发束 LockTempleR1,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockTempleR1,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockTempleL1,独立发束 LockTempleL1,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockTempleL1,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockTempleR2,独立发束 LockTempleR2,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockTempleR2,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockTempleL2,独立发束 LockTempleL2,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockTempleL2,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockBrowR1,独立发束 LockBrowR1,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockBrowR1,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockBrowL1,独立发束 LockBrowL1,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockBrowL1,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockBrowR2,独立发束 LockBrowR2,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockBrowR2,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockBrowL2,独立发束 LockBrowL2,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockBrowL2,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairCrestFlare,独立发束 CrestFlare,-1.0,0,1.0,-1 / 0 / 1,物理,Strand CrestFlare,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairCrestCrown,独立发束 CrestCrown,-1.0,0,1.0,-1 / 0 / 1,物理,Strand CrestCrown,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
 ParamA,元音 A,0.0,0.0,1.0,0 / 1,音频,VoiceA,0,1,0,1,配合 ParamMouthOpenY，需麦克风,HD + Lite
 ParamI,元音 I,0.0,0.0,1.0,0 / 1,音频,VoiceI,0,1,0,1,配合 ParamMouthOpenY，需麦克风,HD + Lite
 ParamU,元音 U,0.0,0.0,1.0,0 / 1,音频,VoiceU,0,1,0,1,配合 ParamMouthOpenY，需麦克风,HD + Lite

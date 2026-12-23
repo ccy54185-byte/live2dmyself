@@ -3,8 +3,8 @@
   "Meta": {
     "PhysicsSettingCount": 13,
     "TotalInputCount": 46,
-    "TotalOutputCount": 19,
-    "VertexCount": 32,
+    "TotalOutputCount": 20,
+    "VertexCount": 33,
     "Fps": 30,
     "EffectiveForces": {
       "Gravity": {
@@ -280,7 +280,7 @@
             "Target": "Parameter",
             "Id": "ParamAngleX"
           },
-          "Weight": 52,
+          "Weight": 73,
           "Type": "X",
           "Reflect": false
         },
@@ -289,7 +289,7 @@
             "Target": "Parameter",
             "Id": "ParamShake"
           },
-          "Weight": 16,
+          "Weight": 20,
           "Type": "X",
           "Reflect": false
         },
@@ -307,7 +307,7 @@
             "Target": "Parameter",
             "Id": "ParamAngleZ"
           },
-          "Weight": 60,
+          "Weight": 27,
           "Type": "Angle",
           "Reflect": false
         },
@@ -316,7 +316,7 @@
             "Target": "Parameter",
             "Id": "ParamTilt"
           },
-          "Weight": 21,
+          "Weight": 12,
           "Type": "Angle",
           "Reflect": false
         },
@@ -325,7 +325,7 @@
             "Target": "Parameter",
             "Id": "ParamWind"
           },
-          "Weight": 22,
+          "Weight": 14,
           "Type": "X",
           "Reflect": false
         }
@@ -1032,7 +1032,7 @@
             "Target": "Parameter",
             "Id": "ParamAngleY"
           },
-          "Weight": 66,
+          "Weight": 75,
           "Type": "X",
           "Reflect": false
         },
@@ -1041,7 +1041,7 @@
             "Target": "Parameter",
             "Id": "ParamNod"
           },
-          "Weight": 21,
+          "Weight": 24,
           "Type": "X",
           "Reflect": false
         },
@@ -1050,7 +1050,7 @@
             "Target": "Parameter",
             "Id": "ParamBodyAngleY"
           },
-          "Weight": 12,
+          "Weight": 11,
           "Type": "X",
           "Reflect": false
         },
@@ -1059,7 +1059,7 @@
             "Target": "Parameter",
             "Id": "ParamHop"
           },
-          "Weight": 12,
+          "Weight": 8,
           "Type": "X",
           "Reflect": false
         }
@@ -1073,7 +1073,18 @@
           "VertexIndex": 1,
           "Type": "Angle",
           "Weight": 100,
-          "Scale": 2.55,
+          "Scale": 3.65,
+          "Reflect": true
+        },
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "ParamHairPitchTip"
+          },
+          "VertexIndex": 2,
+          "Type": "Angle",
+          "Weight": 100,
+          "Scale": 4.3,
           "Reflect": true
         }
       ],
@@ -1103,12 +1114,22 @@
         {
           "Position": {
             "X": 0,
-            "Y": 8
+            "Y": 7
           },
           "Mobility": 0.72,
-          "Delay": 0.98,
-          "Acceleration": 1.22,
-          "Radius": 8
+          "Delay": 0.94,
+          "Acceleration": 1.31,
+          "Radius": 7
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 15.25
+          },
+          "Mobility": 0.78,
+          "Delay": 1.1,
+          "Acceleration": 1.14,
+          "Radius": 8.25
         }
       ]
     },
