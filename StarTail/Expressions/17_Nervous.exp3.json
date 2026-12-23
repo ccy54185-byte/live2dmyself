@@ -1,0 +1,67 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.22,
+  "FadeOutTime": 0.22,
+  "Parameters": [
+    {
+      "Id": "ParamEyeBallForm",
+      "Value": -0.56,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamPupil",
+      "Value": -0.78,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamBrowLAngle",
+      "Value": 0.8,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamBrowRAngle",
+      "Value": 0.8,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamBrowLY",
+      "Value": 0.62,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamBrowRY",
+      "Value": 0.5,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamMouthRound",
+      "Value": 0.47,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "Value": -0.53,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamEarPose",
+      "Value": -0.82,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamEyeSpark",
+      "Value": 0.44,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamSpreadL",
+      "Value": 0.72,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamSpreadR",
+      "Value": 0.84,
+      "Blend": "Overwrite"
+    }
+  ]
+}

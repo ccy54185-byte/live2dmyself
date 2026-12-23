@@ -1,38 +1,38 @@
-# StarTail 星尾
+# StarTail 星尾 · v1.1.0
 
-适用于 VTube Studio 和支持自定义 Cubism 3+ 模型的播放器。异色双眼，双爪各有四根手指。转头时肩膀、前臂和手掌一起跟随，待机时双爪随重心轮流抬起。表情和短动作可以分别触发。
+一只举着粉色肉垫的蓝白小兽。画面左边是紫眼，右边是红眼。白刘海、蓝额毛与耳毛各自回弹，两只前爪随肩膀一起晃动。保留原来的卷尾与举爪姿势，每只前爪都有四指。
 
-[下载高清版 HD](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/main/downloads/StarTail_HD_VTS.zip)　·　[下载轻量版 Lite](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/main/downloads/StarTail_Lite_VTS.zip)　·　[26 秒动作展示](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/main/downloads/StarTail.mp4)　·　[离线表情调校工具](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/main/downloads/StarTail_Expressions.zip)
-
-<p align="center">
-  <img alt="Web 播放器中的星尾全身与单眼眨眼" width="43%" src="preview/Full.png">
-  <img alt="原生播放器中的脸部与双爪近景" width="47%" src="preview/Closeup.png">
-</p>
-
-## 开始直播
-
-1. 选一个版本解压，把整个 **StarTail** 文件夹放入 VTube Studio 的 Live2DModels 目录。入口文件是 StarTail/StarTail.model3.json。
-2. 重新加载模型，在首次配置时选 **Auto-Setup**，然后用手机或摄像头校准面捕。
-3. 在模型设置的 **Idle Animation** 中选择 **Motions/01_Breathe.motion3.json**，即可循环播放 8 秒的双爪、耳朵和尾巴动作。可在热键设置中添加表情切换、清除表情与播放动画。
-4. 需要保留口型或眨眼时，另行下载并解压离线表情工具，打开其中的 HTML 页面导出另一份 .exp3.json 文件。操作说明见 [直播设置](docs/QuickStart.md)。
-
-| 版本 | 适合场景 | 网格 | 纹理 | 仓库中的模型 |
-|---|---|---:|---|---|
-| HD | 电脑直播、近景展示 | 100 | 2 × 4096 | [StarTail](StarTail/) |
-| Lite | 手机或较低显存设备 | 77 | 1 × 2048 | [Lite/StarTail](Lite/StarTail/) |
-
-两版均含 47 个参数、56 个曲面变形器、10 个表情和 6 段动作。表情示例从模型原生渲染器采集。
+**[下载高清版 HD](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.1.0/downloads/StarTail_HD_VTS.zip)**　·　[下载轻量版 Lite](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.1.0/downloads/StarTail_Lite_VTS.zip)　·　[8 秒发束近景](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.1.0/downloads/Strands.mp4)　·　[26 秒动作演示](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.1.0/downloads/StarTail.mp4)
 
 <p align="center">
-  <img alt="开心" width="32%" src="preview/Smile.png">
-  <img alt="惊讶" width="32%" src="preview/Surprise.png">
-  <img alt="眨眼" width="32%" src="preview/Wink.png">
+  <img width="37%" src="preview/Full.png" alt="星尾在 Web 播放器中单眼眨眼">
+  <img width="59%" src="preview/Closeup.png" alt="星尾在原生播放器中的发束近景">
 </p>
 
-## 兼容性与验证
+## 在 VTube Studio 里使用
 
-已经在 Cubism Web Core 4.2.2、Native Core 5.1.0 和 6.0.1 加载两个版本。每个版本在 6.0.1 中完成 268 组姿势检查，并测试了两轮待机与眼口、头部和身体输入同时运行。演示视频使用模拟面捕信号，最后 8 秒展示完整待机周期。尚未在 VTube Studio 中进行真人摄像头实测。
+1. 电脑优先下载 HD。将压缩包里的整个 **StarTail** 文件夹放进 **Live2DModels**。入口为 `StarTail/StarTail.model3.json`。
+2. 首次加载选择 **Auto-Setup**，连接摄像头或手机并校准。先确认左右眼能独立眨眼，张嘴时下颌能打开。
+3. 在 **Idle Animation** 指定 `Motions/01_Breathe.motion3.json`，开启物理。保持头部静止也能看到刘海随风起伏。将表情切换、清除表情和短动作绑定到热键。
+4. 详细步骤见 [直播设置](docs/QuickStart.md)，含五元音、拍爪、表情叠加和升级说明。
 
-各软件的面捕输入、待机循环和自定义模型导入能力有所不同。仅支持旧 .moc 或 VRM 的播放器无法载入这两个包。仓库提供可运行的 .moc3 文件，原始分层画稿和私有制作源文件未公开。本仓库未授予第三方商用或再分发许可。
+| 版本 | 使用建议 | 发束运动 | 参数 | 网格 | 纹理 |
+|---|---|---|---:|---:|---|
+| [HD](StarTail/) | 电脑直播、脸部近景 | 18 路有各自响应，另有整体升降和末端惯性 | 93 | 202 | 2 × 4096² |
+| [Lite](Lite/StarTail/) | 手机或低显存设备 | 保留发束网格，复用部分物理输入 | 78 | 114 | 1 × 2048² |
 
-[参数映射](docs/Parameters.csv)　·　[验收记录与公开样例对照](docs/QA.md)　·　[发行页面](https://github.com/ccy54185-byte/live2dmyself/releases/tag/v1.0.0)
+两版都有 18 种情绪、8 种特效、12 段动作。转头时面部会与高举的爪子自然重叠。视频采用真实模型和模拟面捕输入，末尾 8 秒展示待机和面捕同时运行。已在三版 Cubism Core 加载，尚未在 VTube Studio 和真人摄像头上实测。
+
+## 做出自己的直播表情
+
+[下载离线表情工坊](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.1.0/downloads/StarTail_Expressions.zip) 后打开 HTML，选择情绪、调节强度与淡入时间、勾选保留面捕口型或眨眼，叠加星光、爱心、眼泪等效果，导出 `.exp3.json`。
+
+<p align="center">
+  <img width="32%" src="preview/Smile.png" alt="微笑">
+  <img width="32%" src="preview/Wink.png" alt="眨眼">
+  <img width="32%" src="preview/Surprise.png" alt="惊讶">
+</p>
+
+[验收和版本对比](docs/QA.md)　·　[参数映射表](docs/Parameters.csv)　·　[发束清单](docs/Strands.csv)　·　[上一版 v1.0.0](https://github.com/ccy54185-byte/live2dmyself/releases/tag/v1.0.0)
+
+本仓库提供运行包与使用文档。分层母稿、可重建绑定源码单独交付给委托人。公开下载不代表授予角色的商业使用或转售许可。

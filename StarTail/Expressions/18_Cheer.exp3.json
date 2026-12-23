@@ -1,0 +1,72 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.22,
+  "FadeOutTime": 0.22,
+  "Parameters": [
+    {
+      "Id": "ParamEyeLSmile",
+      "Value": 1,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamEyeRSmile",
+      "Value": 1,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamEyeSquintL",
+      "Value": 0.22,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamEyeSquintR",
+      "Value": 0.22,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "Value": 1,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamEyeSpark",
+      "Value": 1,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamCheek",
+      "Value": 0.88,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamPawL",
+      "Value": 0.79,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamPawR",
+      "Value": 0.91,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamSpreadL",
+      "Value": 0.92,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamSpreadR",
+      "Value": 1,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamEarPose",
+      "Value": 1,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamPupil",
+      "Value": 0.53,
+      "Blend": "Overwrite"
+    }
+  ]
+}

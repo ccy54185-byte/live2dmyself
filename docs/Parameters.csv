@@ -1,48 +1,94 @@
-﻿ID,名称,最小,默认,最大,关键值,来源,输入或物理组,输入起点,输入终点,输出起点,输出终点,说明
-ParamAngleX,头部左右,-30.0,0.0,30.0,-30 / -15 / 0 / 15 / 30,面捕,FaceAngleX,-30,30,-30,30,鼻尖转向画面右方
-ParamAngleY,头部上下,-20.0,0.0,20.0,-20 / -10 / 0 / 10 / 20,面捕,FaceAngleY,-20,20,-20,20,抬头且下颌露出增加
-ParamAngleZ,头部倾斜,-30.0,0.0,30.0,-30 / -15 / 0 / 15 / 30,面捕,FaceAngleZ,-30,30,-30,30,头顶向画面右侧倾斜
-ParamEyeLOpen,左眼开合,0,1.0,1,0 / 0.08 / 0.18 / 0.38 / 0.68 / 1,面捕,EyeOpenLeft,0,1,0,1,画面右侧红瞳睁开
-ParamEyeROpen,右眼开合,0,1.0,1,0 / 0.08 / 0.18 / 0.38 / 0.68 / 1,面捕,EyeOpenRight,0,1,0,1,画面左侧蓝紫瞳睁开
-ParamEyeLSmile,左眼笑意,0.0,0.0,1.0,0 / 1,面捕,MouthSmile,0.35,1,0,1,画面右侧下睑随笑抬高
-ParamEyeRSmile,右眼笑意,0.0,0.0,1.0,0 / 1,面捕,MouthSmile,0.35,1,0,1,画面左侧下睑随笑抬高
-ParamEyeBallX,共同视线横向,-1.0,0.0,1.0,-1 / 0 / 1,面捕,EyeLeftX,-1,1,-1,1,双瞳同时向画面右看
-ParamEyeBallY,共同视线纵向,-1.0,0.0,1.0,-1 / 0 / 1,面捕,EyeLeftY,-1,1,-1,1,双瞳同时向上看
-ParamBrowLY,左眉抬升,-1.0,0.0,1.0,-1 / 0 / 1,面捕,BrowLeftY,0,1,-1,1,画面右眉向上
-ParamBrowRY,右眉抬升,-1.0,0.0,1.0,-1 / 0 / 1,面捕,BrowRightY,0,1,-1,1,画面左眉向上
-ParamMouthOpenY,开口量,0,0.0,1,0 / 0.065 / 0.16 / 0.43 / 0.72 / 1,面捕,MouthOpen,0,1,0,1,唇线分离并露出内口
-ParamMouthForm,嘴角曲率,-1,0.0,1,-1 / -0.5 / 0 / 0.5 / 1,面捕,MouthSmile,0,1,-1,1,负值委屈 正值微笑
-ParamBodyAngleX,身体左右,-10.0,0.0,10.0,-10 / 0 / 10,面捕,FaceAngleX,-30,30,-6,6,躯干略向画面右转
-ParamBodyAngleY,身体上下,-10.0,0.0,10.0,-10 / 0 / 10,面捕,FaceAngleY,-20,20,-4,4,肩线略上提
-ParamBodyAngleZ,身体倾斜,-10.0,0.0,10.0,-10 / -5 / 0 / 5 / 10,面捕,FaceAngleZ,-30,30,-4,4,以髋为轴向画面右倾
-ParamBreath,呼吸,0.0,0.0,1.0,0 / 0.5 / 1,自动,Auto-breath,,,0,1,吸气时肩胸与前爪微抬
-ParamEarL,左耳弹动,-1.0,0.0,1.0,-1 / 0 / 1,物理,EarL 1号,,,-1,1,画面右耳向内竖起 负值向外垂
-ParamEarR,右耳弹动,-1.0,0.0,1.0,-1 / 0 / 1,物理,EarR 1号,,,-1,1,画面左耳向内竖起 负值向外垂
-ParamHairFront,额发摆动,-1.0,0.0,1.0,-1 / 0 / 1,物理,Fringe 1号,,,-1,1,额发末端向画面右侧摆
-ParamHairSide,颊毛摆动,-1.0,0.0,1.0,-1 / 0 / 1,物理,Cheek 1号,,,-1,1,颊毛末端向画面右侧摆
-ParamChestFur,胸毛摆动,-1.0,0.0,1.0,-1 / 0 / 1,物理,Ruff 1号,,,-1,1,胸毛末端向画面右侧摆
-ParamTailBase,卷尾根部,-1.0,0.0,1.0,-1 / 0 / 1,物理,Tail 1号,,,-1,1,尾外弧略向画面右移
-ParamTailTip,卷尾末端,-1.0,0.0,1.0,-1 / 0 / 1,物理,Tail 2号,,,-1,1,黄绿尾尖向画面右侧偏
-ParamPawL,左前爪抬落,-1.0,0.0,1.0,-1 / 0 / 1,表情,手动关键点或热键,,,-1,1,画面右侧前爪小幅抬起
-ParamPawR,右前爪抬落,-1.0,0.0,1.0,-1 / 0 / 1,表情,手动关键点或热键,,,-1,1,画面左侧前爪小幅抬起
-ParamFootL,左后脚,-1.0,0.0,1.0,-1 / 0 / 1,手动,热键,,,,,画面右侧的脚尖向外抬起
-ParamFootR,右后脚,-1.0,0.0,1.0,-1 / 0 / 1,手动,热键,,,,,画面左侧的脚尖向外抬起
-ParamSpreadL,左前爪展指,-1.0,0.0,1.0,-1 / 0 / 1,手动,热键,,,,,画面右侧四指张开
-ParamSpreadR,右前爪展指,-1.0,0.0,1.0,-1 / 0 / 1,手动,热键,,,,,画面左侧四指张开
-ParamBrowLAngle,左眉角度,-1,0,1,-1 / 0 / 1,表情或动作,,,,-1,1,可手动调节
-ParamBrowRAngle,右眉角度,-1,0,1,-1 / 0 / 1,表情或动作,,,,-1,1,可手动调节
-ParamCheek,脸红,0,0.35,1,0 / 0.5 / 1,表情或动作,,,,0,1,可手动调节
-ParamEyeBallForm,瞳孔缩放,-1,0,1,-1 / 0 / 1,表情或动作,,,,-1,1,可手动调节
-ParamEyeSpark,眼神光,0,0.5,1,0 / 0.5 / 1,表情或动作,,,,0,1,可手动调节
-ParamMouthRound,圆唇,0,0,1,0 / 1,表情或动作,,,,0,1,可手动调节
-ParamTailSwing,主动摆尾,-1,0,1,-1 / 0 / 1,表情或动作,,,,-1,1,可手动调节
-ParamEarPose,立耳与垂耳,-1,0,1,-1 / 0 / 1,表情或动作,,,,-1,1,可手动调节
-ParamSway,待机重心,-1,0,1,-1 / 0 / 1,表情或动作,,,,-1,1,可手动调节
-ParamPuff,鼓腮,0,0,1,0 / 1,表情或动作,,,,0,1,可手动调节
-ParamTongue,舌尖抬落,-1,0,1,-1 / 0 / 1,表情或动作,,,,-1,1,可手动调节
-ParamFangs,尖牙显示,0,1,1,0 / 1,表情或动作,,,,0,1,可手动调节
-ParamPawBounceL,左掌回弹,-1,0,1,-1 / 0 / 1,物理,Paw recoil L,,,-1,1,由物理文件输出
-ParamPawBounceR,右掌回弹,-1,0,1,-1 / 0 / 1,物理,Paw recoil R,,,-1,1,由物理文件输出
-ParamEyeJiggle,眼神光惯性,-1,0,1,-1 / 0 / 1,物理,Reflected light,,,-1,1,由物理文件输出
-ParamEarFlickL,左耳主动抖动,-1,0,1,-1 / 0 / 1,表情或动作,,,,-1,1,可手动调节
-ParamEarFlickR,右耳主动抖动,-1,0,1,-1 / 0 / 1,表情或动作,,,,-1,1,可手动调节
+﻿ID,名称,最小,默认,最大,关键值,来源,输入或物理组,输入起点,输入终点,输出起点,输出终点,说明,版本
+ParamAngleX,头部左右,-30.0,0.0,30.0,-30 / -20 / -10 / 0 / 10 / 20 / 30,面捕,FaceAngleX,-30,30,-30,30,鼻尖转向画面右方,HD + Lite
+ParamAngleY,头部上下,-20.0,0.0,20.0,-20 / -13.3333 / -6.66667 / 0 / 6.66667 / 13.3333 / 20,面捕,FaceAngleY,-20,20,-20,20,抬头且下颌露出增加,HD + Lite
+ParamAngleZ,头部倾斜,-30.0,0.0,30.0,-30 / -15 / 0 / 15 / 30,面捕,FaceAngleZ,-30,30,-30,30,头顶向画面右侧倾斜,HD + Lite
+ParamEyeLOpen,左眼开合,0,1.0,1,0 / 0.08 / 0.15 / 0.22 / 0.38 / 0.68 / 1,面捕,EyeOpenLeft,0,1,0,1,画面右侧红瞳睁开,HD + Lite
+ParamEyeROpen,右眼开合,0,1.0,1,0 / 0.08 / 0.15 / 0.22 / 0.38 / 0.68 / 1,面捕,EyeOpenRight,0,1,0,1,画面左侧蓝紫瞳睁开,HD + Lite
+ParamEyeLSmile,左眼笑意,0.0,0.0,1.0,0 / 1,面捕,MouthSmile,0.35,1,0,1,画面右侧下睑随笑抬高,HD + Lite
+ParamEyeRSmile,右眼笑意,0.0,0.0,1.0,0 / 1,面捕,MouthSmile,0.35,1,0,1,画面左侧下睑随笑抬高,HD + Lite
+ParamEyeBallX,共同视线横向,-1.0,0.0,1.0,-1 / 0 / 1,面捕,EyeLeftX,-1,1,-1,1,双瞳同时向画面右看,HD + Lite
+ParamEyeBallY,共同视线纵向,-1.0,0.0,1.0,-1 / 0 / 1,面捕,EyeLeftY,-1,1,-1,1,双瞳同时向上看,HD + Lite
+ParamBrowLY,左眉抬升,-1.0,0.0,1.0,-1 / 0 / 1,面捕,BrowLeftY,0,1,-1,1,画面右眉向上,HD + Lite
+ParamBrowRY,右眉抬升,-1.0,0.0,1.0,-1 / 0 / 1,面捕,BrowRightY,0,1,-1,1,画面左眉向上,HD + Lite
+ParamMouthOpenY,开口量,0,0.0,1,0 / 0.065 / 0.16 / 0.43 / 0.72 / 1,面捕,MouthOpen,0,1,0,1,启用唇同步后也可选 VoiceVolumePlusMouthOpen,HD + Lite
+ParamMouthForm,嘴角曲率,-1,0.0,1,-1 / -0.5 / 0 / 0.5 / 1,面捕,MouthSmile,0,1,0,0.9,中性时归零，负值由表情控制,HD + Lite
+ParamBodyAngleX,身体左右,-10.0,0.0,10.0,-10 / 0 / 10,面捕,FaceAngleX,-30,30,-4,4,躯干略向画面右转,HD + Lite
+ParamBodyAngleY,身体上下,-10.0,0.0,10.0,-10 / 0 / 10,面捕,FaceAngleY,-20,20,-3,3,肩线略上提,HD + Lite
+ParamBodyAngleZ,身体倾斜,-10.0,0.0,10.0,-10 / -5 / 0 / 5 / 10,面捕,FaceAngleZ,-30,30,-3,3,以髋为轴向画面右倾,HD + Lite
+ParamBreath,呼吸,0.0,0.0,1.0,0 / 0.5 / 1,待机,01_Breathe,,,0.0,1.0,避免多路呼吸同时驱动,HD + Lite
+ParamEarL,左耳弹动,-1.0,0.0,1.0,-1 / 0 / 1,物理,EarL,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamEarR,右耳弹动,-1.0,0.0,1.0,-1 / 0 / 1,物理,EarR,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamHairFront,额发摆动,-1.0,0.0,1.0,-1 / 0 / 1,物理,Fringe,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamHairSide,颊毛摆动,-1.0,0.0,1.0,-1 / 0 / 1,物理,Cheek,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamChestFur,胸毛摆动,-1.0,0.0,1.0,-1 / 0 / 1,物理,Ruff,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamTailBase,卷尾根部,-1.0,0.0,1.0,-1 / 0 / 1,物理,Tail,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamTailTip,卷尾末端,-1.0,0.0,1.0,-1 / 0 / 1,物理,Tail,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamPawL,左前爪抬落,-1.0,0.0,1.0,-1 / 0 / 1,表情,手动关键点或热键,,,-1,1,画面右侧前爪小幅抬起,HD + Lite
+ParamPawR,右前爪抬落,-1.0,0.0,1.0,-1 / 0 / 1,表情,手动关键点或热键,,,-1,1,画面左侧前爪小幅抬起,HD + Lite
+ParamFootL,左后脚,-1.0,0.0,1.0,-1 / 0 / 1,手动,热键,,,,,画面右侧的脚尖向外抬起,HD + Lite
+ParamFootR,右后脚,-1.0,0.0,1.0,-1 / 0 / 1,手动,热键,,,,,画面左侧的脚尖向外抬起,HD + Lite
+ParamSpreadL,左前爪展指,-1.0,0.0,1.0,-1 / 0 / 1,手动,热键,,,,,画面右侧四指张开,HD + Lite
+ParamSpreadR,右前爪展指,-1.0,0.0,1.0,-1 / 0 / 1,手动,热键,,,,,画面左侧四指张开,HD + Lite
+ParamBrowLAngle,左眉角度,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
+ParamBrowRAngle,右眉角度,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
+ParamCheek,脸红,0,0.35,1,0 / 0.5 / 1,表情或动作,热键,,,0,1,根据需要手动调节,HD + Lite
+ParamEyeBallForm,瞳孔缩放,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
+ParamEyeSpark,眼神光,0,0.5,1,0 / 0.5 / 1,表情或动作,热键,,,0,1,根据需要手动调节,HD + Lite
+ParamMouthRound,圆唇,0,0,1,0 / 1,表情或动作,热键,,,0,1,根据需要手动调节,HD + Lite
+ParamTailSwing,主动摆尾,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
+ParamEarPose,立耳与垂耳,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
+ParamSway,待机重心,-1,0,1,-1 / 0 / 1,待机,01_Breathe,,,-1,1,避免多路呼吸同时驱动,HD + Lite
+ParamPuff,鼓腮,0,0,1,0 / 1,面捕可选,CheekPuff,0,1,0,1,设备不提供该输入时使用 07_Puff,HD + Lite
+ParamTongue,舌尖抬落,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
+ParamFangs,尖牙显示,0,1,1,0 / 1,表情或动作,热键,,,0,1,根据需要手动调节,HD + Lite
+ParamPawBounceL,左掌回弹,-1,0,1,-1 / 0 / 1,物理,Paw recoil L,,,-1,1,由物理文件控制，组名取自 HD,HD + Lite
+ParamPawBounceR,右掌回弹,-1,0,1,-1 / 0 / 1,物理,Paw recoil R,,,-1,1,由物理文件控制，组名取自 HD,HD + Lite
+ParamEyeJiggle,眼神光惯性,-1,0,1,-1 / 0 / 1,物理,Reflected light,,,-1,1,由物理文件控制，组名取自 HD,HD + Lite
+ParamEarFlickL,左耳主动抖动,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
+ParamEarFlickR,右耳主动抖动,-1,0,1,-1 / 0 / 1,表情或动作,热键,,,-1,1,根据需要手动调节,HD + Lite
+ParamWind,待机微风,-1.0,0,1.0,-1 / 0 / 1,待机,01_Breathe,,,-1.0,1.0,避免多路呼吸同时驱动,HD + Lite
+ParamHairTuft,蓝额毛惯性,-1.0,0,1.0,-1 / 0 / 1,物理,Blue crest,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamHairLift,刘海俯仰回弹,-1.0,0,1.0,-1 / 0 / 1,物理,Fringe pitch,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamHairL,左侧刘海惯性,-1.0,0,1.0,-1 / 0 / 1,物理,Temple L,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamHairR,右侧刘海惯性,-1.0,0,1.0,-1 / 0 / 1,物理,Temple R,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamHairTip,前发末端回摆,-1.0,0,1.0,-1 / 0 / 1,物理,Fringe,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamEarTuftL,左耳毛摆动,-1.0,0,1.0,-1 / 0 / 1,物理,Ear fluff L,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamEarTuftR,右耳毛摆动,-1.0,0,1.0,-1 / 0 / 1,物理,Ear fluff R,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamChestTip,胸毛末端回摆,-1.0,0,1.0,-1 / 0 / 1,物理,Ruff,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamTailFeather,尾穗末端惯性,-1.0,0,1.0,-1 / 0 / 1,物理,Tail,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD + Lite
+ParamHairLockWingR,独立发束 LockWingR,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockWingR,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockWingL,独立发束 LockWingL,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockWingL,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockOuterR,独立发束 LockOuterR,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockOuterR,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockOuterL,独立发束 LockOuterL,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockOuterL,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockWispR,独立发束 LockWispR,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockWispR,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockWispL,独立发束 LockWispL,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockWispL,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockCurlR,独立发束 LockCurlR,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockCurlR,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockCurlL,独立发束 LockCurlL,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockCurlL,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockInnerR,独立发束 LockInnerR,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockInnerR,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockInnerL,独立发束 LockInnerL,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockInnerL,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockFineR,独立发束 LockFineR,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockFineR,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairLockHeart,独立发束 LockHeart,-1.0,0,1.0,-1 / 0 / 1,物理,Strand LockHeart,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairCrestHook,独立发束 CrestHook,-1.0,0,1.0,-1 / 0 / 1,物理,Strand CrestHook,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairCrestLow,独立发束 CrestLow,-1.0,0,1.0,-1 / 0 / 1,物理,Strand CrestLow,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamHairCrestSprout,独立发束 CrestSprout,-1.0,0,1.0,-1 / 0 / 1,物理,Strand CrestSprout,,,-1.0,1.0,由物理文件控制，组名取自 HD,HD
+ParamA,元音 A,0.0,0.0,1.0,0 / 1,音频,VoiceA,0,1,0,1,配合 ParamMouthOpenY，需麦克风,HD + Lite
+ParamI,元音 I,0.0,0.0,1.0,0 / 1,音频,VoiceI,0,1,0,1,配合 ParamMouthOpenY，需麦克风,HD + Lite
+ParamU,元音 U,0.0,0.0,1.0,0 / 1,音频,VoiceU,0,1,0,1,配合 ParamMouthOpenY，需麦克风,HD + Lite
+ParamE,元音 E,0.0,0.0,1.0,0 / 1,音频,VoiceE,0,1,0,1,配合 ParamMouthOpenY，需麦克风,HD + Lite
+ParamO,元音 O,0.0,0.0,1.0,0 / 1,音频,VoiceO,0,1,0,1,配合 ParamMouthOpenY，需麦克风,HD + Lite
+ParamMouthX,嘴部左右,-1.0,0.0,1.0,-1 / 0 / 1,面捕可选,MouthX,-1,1,-0.65,0.65,输入可用时启用,HD + Lite
+ParamPupil,瞳孔收放,-1.0,0.0,1.0,-1 / 0 / 1,表情或面捕,MouthOpen,0,1,0,-0.3,选配，张口时轻微缩瞳,HD + Lite
+ParamEyeSquintL,左眼轻眯,0.0,0.0,1.0,0 / 1,表情或面捕,MouthSmile,0.35,1,0,0.35,选配，笑时轻眯,HD + Lite
+ParamEyeSquintR,右眼轻眯,0.0,0.0,1.0,0 / 1,表情或面捕,MouthSmile,0.35,1,0,0.35,选配，笑时轻眯,HD + Lite
+ParamNod,动作点头,-1.0,0.0,1.0,-1 / 0 / 1,动作,Motions,,,-1.0,1.0,叠加在面捕的头身角度上,HD + Lite
+ParamShake,动作摇头,-1.0,0.0,1.0,-1 / 0 / 1,动作,Motions,,,-1.0,1.0,叠加在面捕的头身角度上,HD + Lite
+ParamTilt,动作歪头,-1.0,0.0,1.0,-1 / 0 / 1,动作,Motions,,,-1.0,1.0,叠加在面捕的头身角度上,HD + Lite
+ParamHop,动作蹦跳,0.0,0.0,1.0,0 / 1,动作,Motions,,,0.0,1.0,叠加在面捕的头身角度上,HD + Lite
+ParamFXStars,特效 · 灿星,0.0,0.0,1.0,0 / 0.5 / 1,特效,Expressions/FX,0,1,0,1,可与情绪组合,HD + Lite
+ParamFXHearts,特效 · 爱心,0.0,0.0,1.0,0 / 0.5 / 1,特效,Expressions/FX,0,1,0,1,可与情绪组合,HD + Lite
+ParamFXTears,特效 · 泪光,0.0,0.0,1.0,0 / 0.5 / 1,特效,Expressions/FX,0,1,0,1,可与情绪组合,HD + Lite
+ParamFXBlush,特效 · 红晕,0.0,0.0,1.0,0 / 0.5 / 1,特效,Expressions/FX,0,1,0,1,可与情绪组合,HD + Lite
+ParamFXSweat,特效 · 汗滴,0.0,0.0,1.0,0 / 0.5 / 1,特效,Expressions/FX,0,1,0,1,可与情绪组合,HD + Lite
+ParamFXAnger,特效 · 气鼓鼓,0.0,0.0,1.0,0 / 0.5 / 1,特效,Expressions/FX,0,1,0,1,可与情绪组合,HD + Lite
+ParamFXQuestion,特效 · 问号,0.0,0.0,1.0,0 / 0.5 / 1,特效,Expressions/FX,0,1,0,1,可与情绪组合,HD + Lite
+ParamFXSleep,特效 · 困意,0.0,0.0,1.0,0 / 0.5 / 1,特效,Expressions/FX,0,1,0,1,可与情绪组合,HD + Lite

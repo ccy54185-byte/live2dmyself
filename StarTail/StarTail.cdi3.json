@@ -235,6 +235,236 @@
       "Id": "ParamEarFlickR",
       "GroupId": "",
       "Name": "右耳主动抖动"
+    },
+    {
+      "Id": "ParamWind",
+      "GroupId": "",
+      "Name": "待机微风"
+    },
+    {
+      "Id": "ParamHairTuft",
+      "GroupId": "",
+      "Name": "蓝额毛惯性"
+    },
+    {
+      "Id": "ParamHairLift",
+      "GroupId": "",
+      "Name": "刘海俯仰回弹"
+    },
+    {
+      "Id": "ParamHairL",
+      "GroupId": "",
+      "Name": "左侧刘海惯性"
+    },
+    {
+      "Id": "ParamHairR",
+      "GroupId": "",
+      "Name": "右侧刘海惯性"
+    },
+    {
+      "Id": "ParamHairTip",
+      "GroupId": "",
+      "Name": "前发末端回摆"
+    },
+    {
+      "Id": "ParamEarTuftL",
+      "GroupId": "",
+      "Name": "左耳毛摆动"
+    },
+    {
+      "Id": "ParamEarTuftR",
+      "GroupId": "",
+      "Name": "右耳毛摆动"
+    },
+    {
+      "Id": "ParamChestTip",
+      "GroupId": "",
+      "Name": "胸毛末端回摆"
+    },
+    {
+      "Id": "ParamTailFeather",
+      "GroupId": "",
+      "Name": "尾穗末端惯性"
+    },
+    {
+      "Id": "ParamHairLockWingR",
+      "GroupId": "",
+      "Name": "独立发束 LockWingR"
+    },
+    {
+      "Id": "ParamHairLockWingL",
+      "GroupId": "",
+      "Name": "独立发束 LockWingL"
+    },
+    {
+      "Id": "ParamHairLockOuterR",
+      "GroupId": "",
+      "Name": "独立发束 LockOuterR"
+    },
+    {
+      "Id": "ParamHairLockOuterL",
+      "GroupId": "",
+      "Name": "独立发束 LockOuterL"
+    },
+    {
+      "Id": "ParamHairLockWispR",
+      "GroupId": "",
+      "Name": "独立发束 LockWispR"
+    },
+    {
+      "Id": "ParamHairLockWispL",
+      "GroupId": "",
+      "Name": "独立发束 LockWispL"
+    },
+    {
+      "Id": "ParamHairLockCurlR",
+      "GroupId": "",
+      "Name": "独立发束 LockCurlR"
+    },
+    {
+      "Id": "ParamHairLockCurlL",
+      "GroupId": "",
+      "Name": "独立发束 LockCurlL"
+    },
+    {
+      "Id": "ParamHairLockInnerR",
+      "GroupId": "",
+      "Name": "独立发束 LockInnerR"
+    },
+    {
+      "Id": "ParamHairLockInnerL",
+      "GroupId": "",
+      "Name": "独立发束 LockInnerL"
+    },
+    {
+      "Id": "ParamHairLockFineR",
+      "GroupId": "",
+      "Name": "独立发束 LockFineR"
+    },
+    {
+      "Id": "ParamHairLockHeart",
+      "GroupId": "",
+      "Name": "独立发束 LockHeart"
+    },
+    {
+      "Id": "ParamHairCrestHook",
+      "GroupId": "",
+      "Name": "独立发束 CrestHook"
+    },
+    {
+      "Id": "ParamHairCrestLow",
+      "GroupId": "",
+      "Name": "独立发束 CrestLow"
+    },
+    {
+      "Id": "ParamHairCrestSprout",
+      "GroupId": "",
+      "Name": "独立发束 CrestSprout"
+    },
+    {
+      "Id": "ParamA",
+      "GroupId": "",
+      "Name": "元音 A"
+    },
+    {
+      "Id": "ParamI",
+      "GroupId": "",
+      "Name": "元音 I"
+    },
+    {
+      "Id": "ParamU",
+      "GroupId": "",
+      "Name": "元音 U"
+    },
+    {
+      "Id": "ParamE",
+      "GroupId": "",
+      "Name": "元音 E"
+    },
+    {
+      "Id": "ParamO",
+      "GroupId": "",
+      "Name": "元音 O"
+    },
+    {
+      "Id": "ParamMouthX",
+      "GroupId": "",
+      "Name": "嘴部左右"
+    },
+    {
+      "Id": "ParamPupil",
+      "GroupId": "",
+      "Name": "瞳孔收放"
+    },
+    {
+      "Id": "ParamEyeSquintL",
+      "GroupId": "",
+      "Name": "左眼轻眯"
+    },
+    {
+      "Id": "ParamEyeSquintR",
+      "GroupId": "",
+      "Name": "右眼轻眯"
+    },
+    {
+      "Id": "ParamNod",
+      "GroupId": "",
+      "Name": "动作点头"
+    },
+    {
+      "Id": "ParamShake",
+      "GroupId": "",
+      "Name": "动作摇头"
+    },
+    {
+      "Id": "ParamTilt",
+      "GroupId": "",
+      "Name": "动作歪头"
+    },
+    {
+      "Id": "ParamHop",
+      "GroupId": "",
+      "Name": "动作蹦跳"
+    },
+    {
+      "Id": "ParamFXStars",
+      "GroupId": "",
+      "Name": "特效 · 灿星"
+    },
+    {
+      "Id": "ParamFXHearts",
+      "GroupId": "",
+      "Name": "特效 · 爱心"
+    },
+    {
+      "Id": "ParamFXTears",
+      "GroupId": "",
+      "Name": "特效 · 泪光"
+    },
+    {
+      "Id": "ParamFXBlush",
+      "GroupId": "",
+      "Name": "特效 · 红晕"
+    },
+    {
+      "Id": "ParamFXSweat",
+      "GroupId": "",
+      "Name": "特效 · 汗滴"
+    },
+    {
+      "Id": "ParamFXAnger",
+      "GroupId": "",
+      "Name": "特效 · 气鼓鼓"
+    },
+    {
+      "Id": "ParamFXQuestion",
+      "GroupId": "",
+      "Name": "特效 · 问号"
+    },
+    {
+      "Id": "ParamFXSleep",
+      "GroupId": "",
+      "Name": "特效 · 困意"
     }
   ],
   "ParameterGroups": [],
@@ -302,6 +532,10 @@
     {
       "Id": "Part_Paw_L",
       "Name": "Paw_L"
+    },
+    {
+      "Id": "Part_FX",
+      "Name": "FX"
     }
   ]
 }

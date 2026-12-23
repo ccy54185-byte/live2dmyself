@@ -1,68 +1,58 @@
-# StarTail · 星尾的直播设置
+# 星尾直播设置
 
-## 安装
+## 首次导入与升级
 
-1. 电脑直播优先选 HD。手机或显存紧张时选 Lite。两包使用同一组文件名和参数，安装一个版本即可。切换前请把原文件夹移到别处备份，避免覆盖个人设置。
-2. 解压后，在 VTube Studio 的模型选择界面打开模型文件夹，将解压得到的整个 **StarTail** 文件夹复制进去。确认目录层级为 **Live2DModels/StarTail/StarTail.model3.json**。保留旁边的 .moc3、物理、纹理、表情和动作文件。
-3. 重新打开模型列表，选择有蓝紫、红色异瞳的角色。首次加载时运行 **Auto-Setup**。VTube Studio 会生成本机使用的 .vtube.json。这份交付保留了首次配置流程，以便使用你的输入设备和追踪设置。
-4. 选定摄像头或手机面捕，正视镜头校准。先检查眨眼和张口，再检查转头方向与幅度。模型的左右按角色自身计算，画面左侧是 R 的紫眼，右侧是 L 的红眼。若使用镜像，请按实际动作核对。
+1. 选用一个版本。解压后保留整个 StarTail 文件夹，放入 VTube Studio 模型目录。应能直接看到 `Live2DModels/StarTail/StarTail.model3.json` 和同级的 `.moc3`。请勿单独移动纹理、动作或物理文件。
+2. 从 v1.0 升级时先在模型目录外备份旧文件夹和个人的 `.vtube.json`。两个版本同名，建议使用全新目录加载，避免把旧的动作、个人映射和两套贴图混在一起。
+3. 重新打开模型列表，选择星尾。首次运行 **Auto-Setup** 生成本机配置，选择电脑摄像头或手机追踪，正对镜头校准。先不加载表情，分别眨眼、说话、转头。
+4. 开启模型物理，在 **Idle Animation** 选择 `Motions/01_Breathe.motion3.json`。它包含 8 秒呼吸、重心、错峰抬爪、展指、耳朵、后脚、摆尾与微风。若有自动呼吸输入，将呼吸交给其中一路。其他播放器可能需要宿主循环触发 Idle 组第 0 项。
+5. 加入几个热键，推荐表情切换、清除全部表情、挥爪和点头。设备不同，自动映射会有差异，按下表检查输入输出。说明和参数表给出的数值是调校起点。
 
-5. 进入模型设置，在默认待机动画（Idle Animation）中选择 **Motions/01_Breathe.motion3.json**。双爪会随上身轻摆并轮流抬起。用表情或热键固定双爪时，先关闭相应表情再检查待机。
+## 电脑摄像头
 
-模型背景透明。视频里的深蓝色来自播放窗口。录制示范使用参数输入，没有录制真人面捕或声音。模型运行不要求安装 Cubism Editor、Python 或 Node.js。
-
-## 表情与热键
-
-在 VTube Studio 的热键设置中添加表情切换或播放动画，选择对应文件。推荐先设置常用的微笑、眨眼、挥爪、伸展和清除表情。按键留给你选择，避免和直播软件冲突。默认脸可以跟随面捕。
-
-| 文件开头 | 表现 | 直播提示 |
+| VTS 输入 | 输出参数 | 调整方法 |
 |---|---|---|
-| 01_Smile | 微笑和脸红 | 固定嘴角，仍可开口 |
-| 02_Happy | 双眼笑弯、抬爪、立耳 | 固定闭眼，仍可开口 |
-| 03_Fangs | 露牙、舌尖抬起 | 固定嘴形和开度 |
-| 04_Wink | 红眼一侧眨眼、展指 | 固定单眼 |
-| 05_Surprise | 缩瞳、圆唇、四指张开 | 固定双眼与嘴形 |
-| 06_Droop | 委屈、垂耳、垂爪 | 固定嘴角，仍可开口 |
-| 07_Puff | 鼓腮、抿嘴 | 固定闭口 |
-| 08_Stars | 放大虹膜、增强高光、双爪张开 | 保留眼口开合 |
-| 09_Sleep | 双眼轻闭、耳爪放松 | 固定闭眼闭口 |
-| 10_Curious | 眉耳不对称、单爪上抬 | 固定圆唇，仍可开口 |
+| FaceAngleX、Y、Z | ParamAngleX、Y、Z | 模型范围 ±30、±20、±30。近景先用 ±24、±15、±18，避免前爪常挡到眼角 |
+| FaceAngleX、Y、Z | ParamBodyAngleX、Y、Z | 头部已有肩颈联动，身体从 ±4、±3、±3 开始。如果已有独立身体追踪，可换成相应输入 |
+| EyeOpenLeft、Right | ParamEyeLOpen、ParamEyeROpen | 闭眼 0，睁眼 1。角色左眼为画面右侧的红眼，镜像时以实际动作核对 |
+| EyeLeftX、Y | ParamEyeBallX、Y | 双眼跟随，试用输出 ±0.75。如果普通摄像头视线飘动，可收窄范围 |
+| BrowLeftY、BrowRightY | ParamBrowLY、ParamBrowRY | 放松时输出约 0。若只提供 Brows，左右可共用 |
+| MouthSmile | ParamMouthForm | 中性 0，微笑约 0.9，负值留给委屈表情 |
+| MouthOpen | ParamMouthOpenY | 合口时 0，充分张口时 1。常态露牙时先校准静止下限 |
+| MouthSmile | ParamEyeLSmile、ParamEyeRSmile | 可选，微笑时抬下眼睑。ParamEyeSquintL、R 可以额外控制轻眯 |
 
-若表情切换后嘴或眼睛停止跟踪，先清除表情。想长期保持表情，打开单独提供的 **StarTail_Expressions.html**，选择表情，勾选要保留的口型或眨眼，调节淡入淡出后导出。将新 .exp3.json 放到 StarTail/Expressions，重新加载模型并把表情热键指向新文件。文件名以 ST_ 开头，原版仍在。工具显示原生渲染的样例帧，勾选后显示用于对比的示例开口或睁眼。淡入淡出时间在实际播放时体现。其他只读取清单的 SDK 程序还需要将自制表情登记到 model3 的 Expressions 数组。
+瞳孔 ParamPupil 与整个虹膜 ParamEyeBallForm 分开。可使用惊讶、专注、紧张等表情改变，也可用 MouthOpen 小幅缩瞳。保留默认值即可进行基础面捕。手机输入中若有 MouthX、CheekPuff，可分别绑定 ParamMouthX、ParamPuff。不同设备和追踪器提供的输入会有差异。
 
-## 动作
+## 说话与五元音
 
-| 文件开头 | 时间 | 动作设计 |
-|---|---|---|
-| 01_Breathe | 8 秒 | 待机循环。重心左右转移、双爪错峰抬落、四指轻张、呼吸、抖耳与摆尾 |
-| 02_Wave | 2.6 秒 | 画面左爪先蓄力再挥动，四指配合张合 |
-| 03_Listen | 2.4 秒 | 左右耳错开抖动，一只爪子跟随 |
-| 04_Stretch | 3.5 秒 | 抬双爪、展指、后脚伸展、尾巴反向摆动 |
-| 05_Pat | 2.2 秒 | 两爪交替轻拍，掌心回弹 |
-| 06_Swish | 3 秒 | 卷尾往返，双脚配合保持平衡 |
+基础模式只需 MouthOpen 和 MouthSmile。需要元音口型时，在 VTube Studio 中启用麦克风和唇形同步，分别把 VoiceA、VoiceI、VoiceU、VoiceE、VoiceO 映射到 ParamA、ParamI、ParamU、ParamE、ParamO，输入和输出均从 0 至 1。可将开口改用 VoiceVolumePlusMouthOpen，避免多路同时写 ParamMouthOpenY。五元音只改变嘴形，开口量仍决定嘴是否打开。音素识别由宿主提供，视频通过编排参数演示。
 
-在只播放一次动作的程序中，需要让宿主循环触发 Idle 组第 0 项。若已在用另一条自动呼吸输入，建议只保留一个呼吸驱动。五个短动作不写入头部 XYZ、眼睛开合和嘴形。部分表情会持续控制耳朵、爪子，播放同部位动作前清除对应表情。
+## 头发、双爪与尾巴
 
-## 面捕微调
+- 待机用 ParamWind 驱动微风。直接转头也能带动刘海、蓝色额毛、耳毛和颊毛。通常无需给物理输出再指定摄像头输入。逐束映射见 [Strands.csv](Strands.csv)。
+- 每只前爪各有四组手指和指垫。ParamPawL、R 控制抬落，ParamSpreadL、R 控制每只爪的四指张开。手掌与上臂随躯干一起走。没有逐指摄像头识别。
+- 尾根、卷尾和尾穗分别有惯性。若没有任何跟随动作，检查物理是否启用以及模型旁的 StarTail.physics3.json 是否保留。动作与物理交由宿主播放。
+- 若低帧率影响直播，优先切换 Lite。它使用单张 2048 贴图，头发保留独立网格和变形，部分驱动通道共用。
 
-| 输入 | 模型参数 | 调校建议 |
-|---|---|---|
-| FaceAngleX、Y、Z | ParamAngleX、Y、Z | 模型范围分别为 ±30、±20、±30。直播近景可以先用 ±24、±15、±18，让高举的前爪少挡眼角 |
-| EyeOpenLeft、Right | ParamEyeLOpen、ROpen | 0 闭合，1 睁开。分别检查单眼，避免轻眨停在半睁状态 |
-| EyeLeftX、Y | ParamEyeBallX、Y | 两眼联动。先从输出 ±0.75 开始 |
-| MouthOpen、MouthSmile | ParamMouthOpenY、MouthForm | 平静时前者接近 0，后者接近 0。笑时后者接近 1 |
-| FaceAngleX、Y、Z | ParamBodyAngleX、Y、Z | 头部已有基础联动，建议从身体输出 ±4、±3、±3 开始，减少叠加幅度 |
+## 动作与表情
 
-耳朵、额发、颊毛、胸毛、尾巴、掌心和眼睛高光的物理输出不需要重复映射。附表 Parameters.csv 列出所有 47 个输出参数。两个前爪各有四指，手指和指垫成对变形，每只爪子有各自的展指控制。没有逐根手指的摄像头追踪。
+| 动作文件 | 表现与使用 |
+|---|---|
+| 01_Breathe | 8 秒待机，可在说话和眨眼的同时循环 |
+| 02_Wave、03_Listen、04_Stretch | 单爪挥动、侧耳听、伸展 |
+| 05_Pat、06_Swish | 交替拍爪、摆尾 |
+| 07_Nod、08_Shake、09_Tilt | 点头、摇头和歪头，单独的动作通道叠加面捕 |
+| 10_Hello、11_Hop | 双爪打招呼、蹦跳 |
+| 12_Yawn | 哈欠会主动闭眼和张口，讲话时慎用 |
 
-## 其他播放器
+01 至 10 号情绪依次为微笑、大笑、露牙、单眼眨、惊讶、委屈、鼓腮、星星眼、睡意和好奇。11 至 18 号依次为专注、吐舌、撒娇、害羞、生气、疑惑、紧张和欢呼。FX01 至 FX08 依次为星光、爱心、泪光、红晕、汗滴、气鼓鼓、问号、困意。
 
-入口文件为 **StarTail.model3.json**，模型采用 MOC3 3.03 格式。需要支持 Cubism 3 及以上运行时和 PNG 纹理的宿主。新版 Cubism 应用是否开放自定义导入、是否驱动摄像头、是否能识别动作和表情，由各自软件决定。仅支持旧 .moc、VRM 或静态 PNG 的软件无法直接载入此包。
+建议用 08_Stars 配 FX01_Stars、13_Please 配 FX02_Hearts、06_Droop 配 FX03_Tears、16_Puzzled 配 FX07_Question。避免同时激活多个固定同一参数的表情。如果宿主每次加载表情都会清除上一个，在离线工坊中将情绪和特效导出为同一文件。
 
-只输入标准 ParamAngleX、ParamAngleY、ParamAngleZ 时，上半身和前爪已经随头部运动。另有身体追踪的宿主可向 ParamBodyAngleX、ParamBodyAngleY、ParamBodyAngleZ 输入独立数据。单独驱动 ParamBreath 也会带动掌腕。ParamSway 由待机曲线驱动，通常无需映射。动作曲线不覆盖眼睛开合、嘴形、头部和身体角度。
+解压工坊压缩包后，在浏览器打开 StarTail_Expressions.html。选择情绪或只叠加特效，调整 25%、50%、75%、100% 四档强度及淡入淡出时间，选中保留面捕口型或眨眼来移除对应固定值。预览由原生静帧与特效图层合成，实际动效以播放器为准。导出后把新文件放到 Expressions 文件夹，重新加载模型并设置表情热键。其他宿主可能还需要将自定义表情加入 model3.json 的 FileReferences.Expressions。
 
-## 文件与范围
+## 兼容范围
 
-HD 使用两张 4096 贴图，Lite 使用一张 2048 贴图。Lite 是运行版本，原始分层画稿与重建源码在独立的私有源包中。没有 Cubism Editor 原生的 .cmo3 工程，不能直接在 Editor 内打开运行时文件继续编辑。软件版本与验收范围见 QA.md。
+入口为 StarTail.model3.json，二进制使用 MOC3 3.03。需要支持自定义 Cubism 3.03 或更新格式的宿主。只支持旧 .moc 或 VRM 的应用无法直接载入。VTube Studio 负责设备校准和热键，本包不附个人配置。模型透明，视频里的蓝色是录制背景。
 
-[VTube Studio 的模型导入说明](https://github.com/DenchiSoft/VTubeStudio/wiki/Loading-your-own-Models)　·　[面捕输入说明](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings)
+[官方模型导入](https://github.com/DenchiSoft/VTubeStudio/wiki/Loading-your-own-Models)　·　[官方输入说明](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings)　·　[完整参数表](Parameters.csv)　·　[测试范围](QA.md)

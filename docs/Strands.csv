@@ -1,0 +1,19 @@
+﻿发束,位置,网格,HD 局部物理参数,Lite 局部输入
+LockWingR,右外翘,ArtMesh_LockWingR,ParamHairLockWingR,ParamHairR
+LockWingL,左外翘,ArtMesh_LockWingL,ParamHairLockWingL,ParamHairL
+LockOuterR,右外层,ArtMesh_LockOuterR,ParamHairLockOuterR,ParamHairR
+LockOuterL,左外层,ArtMesh_LockOuterL,ParamHairLockOuterL,ParamHairL
+LockWispR,右细梢,ArtMesh_LockWispR,ParamHairLockWispR,ParamHairR
+LockWispL,左细梢,ArtMesh_LockWispL,ParamHairLockWispL,ParamHairL
+LockCurlR,右卷梢,ArtMesh_LockCurlR,ParamHairLockCurlR,ParamHairFront
+LockCurlL,左卷梢,ArtMesh_LockCurlL,ParamHairLockCurlL,ParamHairFront
+LockInnerR,右内层,ArtMesh_LockInnerR,ParamHairLockInnerR,ParamHairTip
+LockInnerL,左内层,ArtMesh_LockInnerL,ParamHairLockInnerL,ParamHairTip
+LockFineR,右细刘海,ArtMesh_LockFineR,ParamHairLockFineR,ParamHairFront
+LockHeart,中刘海,ArtMesh_LockHeart,ParamHairLockHeart,ParamHairTip
+CrestHook,蓝额毛右弯,ArtMesh_CrestHook,ParamHairCrestHook,ParamHairL
+CrestLow,蓝额毛下弧,ArtMesh_CrestLow,ParamHairCrestLow,ParamHairTip
+CrestSprout,蓝额毛顶部,ArtMesh_CrestSprout,ParamHairCrestSprout,ParamHairFront
+Bang_R,右鬓发,ArtMesh_Bang_R,ParamHairR,ParamHairR
+Bang_L,左鬓发,ArtMesh_Bang_L,ParamHairL,ParamHairL
+Swoop,蓝色主额毛,ArtMesh_Swoop,ParamHairTuft,ParamHairTuft

@@ -48,6 +48,70 @@
       {
         "Name": "10_Curious",
         "File": "Expressions/10_Curious.exp3.json"
+      },
+      {
+        "Name": "11_Focus",
+        "File": "Expressions/11_Focus.exp3.json"
+      },
+      {
+        "Name": "12_Blep",
+        "File": "Expressions/12_Blep.exp3.json"
+      },
+      {
+        "Name": "13_Please",
+        "File": "Expressions/13_Please.exp3.json"
+      },
+      {
+        "Name": "14_Shy",
+        "File": "Expressions/14_Shy.exp3.json"
+      },
+      {
+        "Name": "15_Grumpy",
+        "File": "Expressions/15_Grumpy.exp3.json"
+      },
+      {
+        "Name": "16_Puzzled",
+        "File": "Expressions/16_Puzzled.exp3.json"
+      },
+      {
+        "Name": "17_Nervous",
+        "File": "Expressions/17_Nervous.exp3.json"
+      },
+      {
+        "Name": "18_Cheer",
+        "File": "Expressions/18_Cheer.exp3.json"
+      },
+      {
+        "Name": "FX01_Stars",
+        "File": "Expressions/FX01_Stars.exp3.json"
+      },
+      {
+        "Name": "FX02_Hearts",
+        "File": "Expressions/FX02_Hearts.exp3.json"
+      },
+      {
+        "Name": "FX03_Tears",
+        "File": "Expressions/FX03_Tears.exp3.json"
+      },
+      {
+        "Name": "FX04_Blush",
+        "File": "Expressions/FX04_Blush.exp3.json"
+      },
+      {
+        "Name": "FX05_Sweat",
+        "File": "Expressions/FX05_Sweat.exp3.json"
+      },
+      {
+        "Name": "FX06_Anger",
+        "File": "Expressions/FX06_Anger.exp3.json"
+      },
+      {
+        "Name": "FX07_Question",
+        "File": "Expressions/FX07_Question.exp3.json"
+      },
+      {
+        "Name": "FX08_Sleep",
+        "File": "Expressions/FX08_Sleep.exp3.json"
       }
     ],
     "Motions": {
@@ -81,6 +145,36 @@
         },
         {
           "File": "Motions/06_Swish.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/07_Nod.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/08_Shake.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/09_Tilt.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/10_Hello.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/11_Hop.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.26
+        },
+        {
+          "File": "Motions/12_Yawn.motion3.json",
           "FadeInTime": 0.25,
           "FadeOutTime": 0.26
         }
