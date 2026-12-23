@@ -1,29 +1,29 @@
-# StarTail 星尾 · v1.3.0
+# StarTail 星尾 · v1.4.0
 
-新版把 34 束头发的发根、发中和发梢绑定到同一个椭球头骨坐标系，通过透视投影生成各视角的 Live2D 关键形，再独立调整四个斜向角。蓝额毛反光、白刘海、侧后发和内层遮挡均可分层编辑。
+本版先以原立绘绘制平视三视图和六张俯仰效果稿，再据此重画耳部、侧后毛、白刘海和蓝额毛。34 束可动发束的根尖来自正脸效果稿。左右鼻尖和眼位、抬头时下巴露出的面积、低头时白刘海的覆盖，均以对应画稿作为建模目标。
 
-**[下载高清版 HD](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.3.0/downloads/StarTail_HD_VTS.zip)**　·　[下载轻量版 Lite](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.3.0/downloads/StarTail_Lite_VTS.zip)　·　[基础转头与物理对比视频](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.3.0/downloads/Strands.mp4)　·　[全身演示](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.3.0/downloads/StarTail.mp4)
+**[下载高清版 HD](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.4.0/downloads/StarTail_HD_VTS.zip)**　·　[下载轻量版 Lite](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.4.0/downloads/StarTail_Lite_VTS.zip)　·　[转头与物理对比](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.4.0/downloads/Strands.mp4)　·　[全身演示](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.4.0/downloads/StarTail.mp4)
 
 <p align="center">
-  <img width="52%" src="preview/Nine.png" alt="v1.3 的正面、侧面、抬头低头和四角九宫格">
-  <img width="37%" src="preview/Closeup.png" alt="v1.3 斜向低头的刘海近景">
+  <img width="58%" src="preview/Nine.png" alt="九宫格实际渲染">
+  <img width="38%" src="preview/Closeup.png" alt="斜向低头的发束遮挡">
 </p>
 
-[25 个实际渲染的角度](preview/Keys.png) · [v1.2 九宫格](preview/v1.2-grid.png) · [v1.1 九宫格](preview/v1.1-grid.png) · [验收记录](docs/QA.md)
+[查看 25 个关键角度](preview/Keys.png) · [查看实际图层拆分](preview/LayerBreakdown.png) · [验收记录](docs/QA.md)
 
-## 导入 VTube Studio
+## 在 VTube Studio 中使用
 
-1. 解压后将整个 **StarTail** 文件夹放进 **Live2DModels**。入口为 `StarTail/StarTail.model3.json`。升级前备份旧模型的本机设置。
-2. 首次加载选择 **Auto-Setup** 并校准摄像头或手机。新版 Angle X、Y 的范围均是 ±30，常用映射可先从 X ±24、Y ±20 开始。
-3. 启用物理。在 **Idle Animation** 指定 `Motions/01_Breathe.motion3.json` 可启用呼吸与微风。关闭待机后，快速转头或点头仍能观察到发梢惯性。
+1. 将压缩包内整个 **StarTail** 文件夹放进 **Live2DModels**。入口为 `StarTail/StarTail.model3.json`。
+2. 首次加载选择 **Auto-Setup**，连接摄像头或手机后校准。头部 X、Y、Z 的范围是 ±30。近景直播可先用 X ±24、Y ±20、Z ±18。
+3. 开启物理。需要呼吸和微风时，在 **Idle Animation** 指定 `Motions/01_Breathe.motion3.json`。关闭待机后仍可看到转头和点头产生的惯性。
 
 | 版本 | 发束 | 参数 | 网格 | 纹理 |
 |---|---:|---:|---:|---|
-| [HD](StarTail/) | 34 束独立输出 | 113 | 224 | 2 × 4096² |
-| [Lite](Lite/StarTail/) | 34 束，部分物理通道共用 | 79 | 136 | 1 × 2048² |
+| [HD](StarTail/) | 34 束独立局部驱动 | 113 | 218 | 2 × 4096² |
+| [Lite](Lite/StarTail/) | 34 束，部分物理通道共用 | 79 | 132 | 1 × 2048² |
 
-两版均支持独立眨眼、五元音、18 种情绪、8 种特效和 12 段动作。视频由 Cubism Core 通过编排参数绘制。VTube Studio 真人面捕仍需实机验证。
+两版支持独立眨眼、五元音、18 种情绪、8 种特效与 12 段动作。举爪和四指动作沿用 v1.3。视频使用真实模型与编排输入，VTube Studio 的真人面捕仍待实机验证。
 
-[直播设置](docs/QuickStart.md) · [面捕参数表](docs/Parameters.csv) · [发束清单](docs/Strands.csv) · [离线表情工坊](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.3.0/downloads/StarTail_Expressions.zip)
+[直播设置](docs/QuickStart.md) · [面捕参数](docs/Parameters.csv) · [发束清单](docs/Strands.csv) · [离线表情工坊](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.4.0/downloads/StarTail_Expressions.zip)
 
-运行包与展示视频公开交付。分层母稿和可重建绑定源码单独交给委托人。公开下载不代表授予角色商业使用或转售许可。
+分层母稿、原始效果稿和绑定源码单独交付。公开下载不代表授予角色的商业使用或转售许可。
