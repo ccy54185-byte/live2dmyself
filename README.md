@@ -17,4 +17,6 @@
 
 [直播设置](docs/QuickStart.md) · [面捕参数](docs/Parameters.csv) · [发束清单](docs/Strands.csv) · [离线表情工坊](https://raw.githubusercontent.com/ccy54185-byte/live2dmyself/v1.4.1/downloads/StarTail_Expressions.zip)
 
+[迭代日志](CHANGELOG.md) · [项目接手说明](docs/Handoff.md) · [下载校验](downloads/SHA256SUMS)
+
 分层画稿、局部修订稿和绑定源码单独交付。公开下载不代表授予角色的商业使用或转售许可。
